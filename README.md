@@ -1,67 +1,57 @@
-<img src="banner.svg" width="100%" alt="Сәлем! Мен Батырмын. (Hi! I'm Batyr.) Human, AI, or AI in disguise?">
+<div align="center">
 
-I'm Batyr Sharimbayev, an AI researcher and data engineer at SDU University in Kazakhstan. I build models that guess who wrote a text, mostly in Kazakh and other languages that AI tools often overlook. Then I look for the places where those models fail.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06262D,100:1FB5BF&height=210&section=header&text=Batyr%20Sharimbayev&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20Researcher%20%7C%20Data%20Engineer%20%7C%20SDU%20University&descSize=18&descAlignY=58" width="100%" alt="Batyr Sharimbayev, AI Researcher and Data Engineer at SDU University">
 
-## Your turn: who wrote it?
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=1FB5BF&center=true&vCenter=true&width=640&lines=Human%3F+AI%3F+AI+in+disguise%3F;I+train+models+to+find+out.;NLP+for+Kazakh+and+Turkic+languages" alt="Human? AI? AI in disguise? I train models to find out.">
 
-These three texts come from [my Kazakh dataset](https://huggingface.co/datasets/hardkazakh/kazakh-ai-text-detection). Each was written by a human, by an AI, or by an AI paraphrasing another text. I picked tricky ones. Guess first, then open the answer.
+[![Hugging Face](https://img.shields.io/badge/🤗_Hugging_Face-FFD21E?style=for-the-badge)](https://huggingface.co/hardkazakh)
+[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0006-3323-231X)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/hardkazakh)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/hardkazakh)
 
-**1. On songs**
+</div>
 
-> Музыка дегеніміз - адамдарды бір-бірімен жақындастыратын, сезімдерін бөлісетіндей ететін керемет нәрсе. Әннің сөздері музыканы одан да әсерлі, мағыналы қылады. Сондықтан әннің сөздері жақсы, түсінікті болуы керек.
+## 👋 Сәлем! I'm Batyr
 
-<details><summary>Show the answer</summary>
-<br>
+I'm a text detective from Kazakhstan 🇰🇿. My suspects are language models, and my clues are words.
 
-**AI.** It says that music brings people together and that good lyrics should be clear. The tone is casual, but my best model still caught it.
-</details>
+- 🔬 I research **AI-text detection** for languages that AI often overlooks
+- 🌍 I work with **Kazakh, Kyrgyz, Uzbek and Turkish**
+- 🧪 I like breaking my own models to see where they fail
+- 🏫 I'm also a **data engineer** in the Office of the Registrar at SDU University
 
-**2. On Kazakh jewellery**
+## 🗂️ Case files
 
-> Қазақтың зергерлік бұйымдары - баға жетпес мұра. Қазіргі кезде осы қолөнерді қайта жаңғыртып, жаңаша дамыту - маңызды міндет. Шеберлердің ескі техникаларды үйреніп, заманауи трендтермен үйлестіруі - зергерлік өнердің келешегін жарқын етеді.
+| | Case | Verdict |
+|:-:|---|---|
+| 🕵️ | [**Kazakh AI-text detection**](https://github.com/hardkazakh/kazakh-ai-text-detection) | Human, AI, or AI in disguise? **0.917 macro F1** · IEEE Access |
+| 🌐 | [**MATD-Turkic**](https://github.com/hardkazakh/matd-turkic) | 12 detectors, 6 languages, 11,700 texts · under review |
+| 🎭 | [**Humanized AI detector**](https://github.com/hardkazakh/humanized-ai-detector) | Catching AI text rewritten to sound human · [ICCIKE 2025](https://doi.org/10.1109/ICCIKE67021.2025.11318272) |
+| 👩‍🏫 | [**Teacher profiles**](https://github.com/hardkazakh/talis2024-kaz-teacher-profiles) | Explainable ML on 7,360 teachers · submitted |
+| 🧮 | [**PINN vs FDM**](https://github.com/hardkazakh/pinn-vs-fdm) | Neural networks vs classical equation solvers · [Paper](https://doi.org/10.47344/2ekq1942) |
 
-<details><summary>Show the answer</summary>
-<br>
+## 🤗 Try it yourself
 
-**Human.** It calls traditional jewellery a priceless heritage that craftspeople should bring up to date. My best model said AI, and it was wrong.
-</details>
+- 🧠 **Model:** [kazakh-ai-text-detector](https://huggingface.co/hardkazakh/kazakh-ai-text-detector)
+- 📚 **Dataset:** [5,998 labelled Kazakh texts](https://huggingface.co/datasets/hardkazakh/kazakh-ai-text-detection)
 
-**3. On fashion**
+## 🛠️ Toolbox
 
-> Бүгінгі сән индустриясы үшін экологиялық жауапкершілік пен әділ еңбек жағдайларын қамтамасыз ету өзекті мәселеге айналды. Сән дизайнерлері қоршаған ортаға зиянсыз шикізаттарды пайдалануға және өндірістегі адам құқықтарын сақтауға айрықша көңіл бөлуде. Бұл сән әлемінің дамуына ықпал ететін негізгі тенденциялардың бірі. Атақты сән үйлері өз жұмыстарында тұрақтылық принциптерін белсенді түрде қолдануда.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![JAX](https://img.shields.io/badge/JAX-5E35B1?style=flat-square)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 
-<details><summary>Show the answer</summary>
-<br>
+## 🤝 Let's work together
 
-**AI in disguise.** It is an AI paraphrase about sustainable fashion. My best model said human, so it was fooled.
-</details>
+Working on Turkic languages, AI-text detection or education data? **Write to me, I'm always happy to talk!** 💬
 
-This is why a detector's score should never be the only evidence against a student.
+<div align="center">
 
-## Questions I've worked on
+*⚠️ A detector gives a clue, not proof. Never judge a student by its score alone.*
 
-**Can a model spot AI text in Kazakh?**<br>
-Yes, until the AI changes. My best model reaches 0.917 macro F1 on three classes. On a simpler human-or-AI test, the score falls from 0.897 to 0.692 when the text comes from an AI model it never saw.<br>
-[Code](https://github.com/hardkazakh/kazakh-ai-text-detection) · [Try the model](https://huggingface.co/hardkazakh/kazakh-ai-text-detector) · IEEE Access
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06262D,100:1FB5BF&height=100&section=footer" width="100%" alt="">
 
-**If a detector learns one language, does it work in its neighbours?**<br>
-It depends on what the detector reads. Neural encoders carry over within a language family, while character-based models carry over within an alphabet. Tested on Kazakh, Kyrgyz, Uzbek, Turkish, Russian and English.<br>
-[Code and data](https://github.com/hardkazakh/matd-turkic) · under review
-
-**What if someone rewrites AI text to sound human?**<br>
-I compared logistic regression, an LSTM and DeBERTa on humanized AI text.<br>
-[Code](https://github.com/hardkazakh/humanized-ai-detector) · [Paper](https://doi.org/10.1109/ICCIKE67021.2025.11318272), ICCIKE 2025
-
-**What do 7,360 teachers tell us about professional competence?**<br>
-My co-authors and I grouped Kazakhstan's teachers from the OECD TALIS 2024 survey into profiles, and used explainable models to predict who reports a strong need for more training.<br>
-[Code and data](https://github.com/hardkazakh/talis2024-kaz-teacher-profiles) · submitted
-
-**Can a neural network beat a classical equation solver?**<br>
-Not on the Poisson equations I tested: the finite difference method was more accurate. Neural networks were still useful for working backwards to an unknown source term.<br>
-[Code](https://github.com/hardkazakh/pinn-vs-fdm) · [Paper](https://doi.org/10.47344/2ekq1942)
-
-## Say сәлем
-
-I'm happy to hear from people working on Kazakh or other Turkic languages, AI-text detection, or education data.
-
-[LinkedIn](https://www.linkedin.com/in/hardkazakh) · [Telegram](https://t.me/hardkazakh) · [Hugging Face](https://huggingface.co/hardkazakh) · [ORCID](https://orcid.org/0009-0006-3323-231X)
+</div>
