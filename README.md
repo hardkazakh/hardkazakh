@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" width="100%" alt="Сәлем! Мен Батырмын. (Hi! I'm Batyr.) Human, AI, or AI in disguise?">
+<img src="banner.svg" width="100%" alt="Human or AI? Batyr Sharimbayev, AI-text detection">
 
 [![Hugging Face](https://img.shields.io/badge/🤗_Hugging_Face-FFD21E?style=for-the-badge)](https://huggingface.co/hardkazakh)
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0006-3323-231X)
